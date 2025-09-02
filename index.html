@@ -33,92 +33,280 @@
   </nav>
 
   <!-- Hero Section -->
-  <section class="min-h-screen flex flex-col justify-center items-center text-center bg-gradient-to-r from-[#cde7b0] to-[#6b8e23] text-gray-900 px-4 pt-20">
-    <img src="myphoto.jpg" alt="My Photo" class="w-40 h-40 rounded-full border-4 border-[#6b8e23] mb-6 object-cover" data-aos="zoom-in">
-    <h2 class="text-4xl md:text-6xl font-bold mb-4" data-aos="fade-up">Hi, I'm <span class="text-[#4b5d1f]">Shiristi</span></h2>
-    <p class="text-lg md:text-xl max-w-2xl mb-6" data-aos="fade-up" data-aos-delay="200">Designing clean, thoughtful interfaces where every element has a purpose.</p>
-    <a href="#projects" class="bg-[#6b8e23] text-white px-6 py-3 rounded-full font-semibold shadow hover:bg-[#5c7a1f]" data-aos="fade-up" data-aos-delay="400">View My Work</a>
-  </section>
+<section class="relative min-h-screen flex items-center justify-center px-6 md:px-16 overflow-hidden bg-gradient-to-br from-[#f0f9f0] to-[#e2f0d9] dark:from-gray-900 dark:to-gray-800">
+  <!-- Animated Background Blobs -->
+  <div class="absolute -top-40 -left-40 w-96 h-96 bg-[#cde7b0] rounded-full mix-blend-multiply filter blur-3xl opacity-70 animate-pulse"></div>
+  <div class="absolute -bottom-40 -right-40 w-96 h-96 bg-[#6b8e23] rounded-full mix-blend-multiply filter blur-3xl opacity-70 animate-pulse"></div>
 
-  <!-- About Section -->
-  <section id="about" class="py-16 max-w-6xl mx-auto px-4">
-    <h3 class="text-3xl font-bold mb-10 text-center text-[#6b8e23]" data-aos="fade-down">About Me</h3>
-    <p class="text-lg text-center max-w-3xl mx-auto mb-8" data-aos="fade-up">
-      I am a passionate UI/UX designer who creates clean, user-friendly designs. Below are some of my Figma project links for you to explore my design thinking process.
+  <div class="relative z-10 grid md:grid-cols-2 gap-12 items-center">
+    <!-- Left Content -->
+    <div data-aos="fade-right" data-aos-duration="1000">
+      <h1 class="text-5xl md:text-6xl font-bold leading-tight mb-6">
+        Hi, I’m <span class="text-[#6b8e23]">Shiristi</span> 👋
+      </h1>
+      <p class="text-lg md:text-xl text-gray-700 dark:text-gray-300 mb-6 max-w-lg">
+        A <span class="font-semibold text-[#6b8e23]">UI/UX student</span> passionate about crafting 
+        seamless, human-centered digital experiences that balance 
+        design and usability.
+      </p>
+      <div class="flex gap-4">
+        <a href="#projects" class="px-6 py-3 bg-[#6b8e23] text-white rounded-full shadow-lg hover:bg-[#5c7a1f] transform hover:scale-105 transition">
+          🚀 Explore My Work
+        </a>
+        <a href="#contact" class="px-6 py-3 border-2 border-[#6b8e23] text-[#6b8e23] rounded-full shadow hover:bg-[#6b8e23] hover:text-white transform hover:scale-105 transition">
+          📩 Contact Me
+        </a>
+      </div>
+    </div>
+
+    <!-- Right Content (Profile Image with Floating Effect) -->
+    <div class="flex justify-center relative" data-aos="fade-left" data-aos-duration="1000">
+      <div class="relative">
+        <img src="photo.jpg" alt="Profile photo" class="rounded-full shadow-2xl w-72 h-72 object-cover border-4 border-[#6b8e23] animate-bounce-slow"/>
+        <!-- Floating Glow Ring -->
+        <div class="absolute inset-0 rounded-full border-4 border-[#cde7b0] animate-spin-slow"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Extra Animations -->
+<style>
+  @keyframes bounce-slow {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-12px); }
+  }
+  .animate-bounce-slow {
+    animation: bounce-slow 4s infinite;
+  }
+  @keyframes spin-slow {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+  }
+  .animate-spin-slow {
+    animation: spin-slow 12s linear infinite;
+  }
+</style>
+
+<!-- About + Skills Section -->
+<section id="about" class="py-16 max-w-4xl mx-auto px-6 relative">
+  <h3 class="text-3xl font-bold mb-6 text-center text-[#6b8e23]" data-aos="fade-down">
+    About Me
+  </h3>
+
+  <!-- About Text -->
+  <div class="text-center mb-16" data-aos="fade-up">
+    <p class="text-lg text-gray-700 dark:text-gray-300 leading-relaxed mb-4">
+      Passionate about creating <span class="text-[#6b8e23] font-semibold">intuitive, user-centered designs</span> 
+      that solve real problems. My approach combines research, prototyping, and visual design to craft seamless experiences.
     </p>
-    <div class="max-w-3xl mx-auto" data-aos="fade-up" data-aos-delay="200">
-      <h4 class="text-2xl font-semibold mb-4 text-[#6b8e23]">Skills & Technologies</h4>
-      <ul class="flex flex-wrap justify-center gap-4 text-gray-700 dark:text-gray-300">
-        <li class="bg-[#d3e0a7] dark:bg-[#5a6b1c] px-4 py-2 rounded-full font-semibold">Figma</li>
-        <li class="bg-[#d3e0a7] dark:bg-[#5a6b1c] px-4 py-2 rounded-full font-semibold">Sketch</li>
-        <li class="bg-[#d3e0a7] dark:bg-[#5a6b1c] px-4 py-2 rounded-full font-semibold">Wireframing</li>
-        <li class="bg-[#d3e0a7] dark:bg-[#5a6b1c] px-4 py-2 rounded-full font-semibold">Prototyping</li>
-        <li class="bg-[#d3e0a7] dark:bg-[#5a6b1c] px-4 py-2 rounded-full font-semibold">HTML & CSS</li>
-        <li class="bg-[#d3e0a7] dark:bg-[#5a6b1c] px-4 py-2 rounded-full font-semibold">JavaScript</li>
-        <li class="bg-[#d3e0a7] dark:bg-[#5a6b1c] px-4 py-2 rounded-full font-semibold">User Research</li>
-        <li class="bg-[#d3e0a7] dark:bg-[#5a6b1c] px-4 py-2 rounded-full font-semibold">Personas</li>
-        <li class="bg-[#d3e0a7] dark:bg-[#5a6b1c] px-4 py-2 rounded-full font-semibold">Responsive Design</li>
-      </ul>
+    <p class="text-lg text-gray-700 dark:text-gray-300 leading-relaxed">
+      I enjoy exploring the latest UI/UX trends, refining workflows, and designing interfaces that delight users.
+    </p>
+  </div>
+
+  <!-- Skills Vertical List -->
+  <div class="space-y-6">
+    <!-- Skill 1 -->
+    <div class="flex items-center bg-white dark:bg-gray-800 p-5 rounded-3xl shadow hover:shadow-lg transition transform hover:-translate-y-2" data-aos="fade-right">
+      <i class="fas fa-pencil-ruler text-[#6b8e23] text-3xl mr-6"></i>
+      <div>
+        <h4 class="font-semibold text-lg">Wireframing</h4>
+        <p class="text-sm text-gray-500 dark:text-gray-400">Low to high fidelity wireframes with Figma & Sketch.</p>
+      </div>
     </div>
-  </section>
 
+    <!-- Skill 2 -->
+    <div class="flex items-center bg-white dark:bg-gray-800 p-5 rounded-3xl shadow hover:shadow-lg transition transform hover:-translate-y-2" data-aos="fade-left">
+      <i class="fas fa-users text-[#6b8e23] text-3xl mr-6"></i>
+      <div>
+        <h4 class="font-semibold text-lg">User Research</h4>
+        <p class="text-sm text-gray-500 dark:text-gray-400">Interviews, surveys, and personas for actionable insights.</p>
+      </div>
+    </div>
 
-  <!-- Projects Section -->
-  <section id="projects" class="py-16 max-w-6xl mx-auto px-4">
-    <h3 class="text-3xl font-bold mb-10 text-center text-[#6b8e23]" data-aos="fade-down">My Projects</h3>
-    <div class="grid md:grid-cols-2 gap-8 items-stretch max-w-5xl mx-auto">
+    <!-- Skill 3 -->
+    <div class="flex items-center bg-white dark:bg-gray-800 p-5 rounded-3xl shadow hover:shadow-lg transition transform hover:-translate-y-2" data-aos="fade-right">
+      <i class="fas fa-project-diagram text-[#6b8e23] text-3xl mr-6"></i>
+      <div>
+        <h4 class="font-semibold text-lg">Prototyping</h4>
+        <p class="text-sm text-gray-500 dark:text-gray-400">Interactive prototypes with Figma & Adobe XD.</p>
+      </div>
+    </div>
+
+    <!-- Skill 4 -->
+    <div class="flex items-center bg-white dark:bg-gray-800 p-5 rounded-3xl shadow hover:shadow-lg transition transform hover:-translate-y-2" data-aos="fade-left">
+      <i class="fas fa-laptop-code text-[#6b8e23] text-3xl mr-6"></i>
+      <div>
+        <h4 class="font-semibold text-lg">Responsive Design</h4>
+        <p class="text-sm text-gray-500 dark:text-gray-400">Layouts that adapt seamlessly across devices & screen sizes.</p>
+      </div>
+    </div>
+
+    <!-- Skill 5 -->
+    <div class="flex items-center bg-white dark:bg-gray-800 p-5 rounded-3xl shadow hover:shadow-lg transition transform hover:-translate-y-2" data-aos="fade-right">
+      <i class="fas fa-universal-access text-[#6b8e23] text-3xl mr-6"></i>
+      <div>
+        <h4 class="font-semibold text-lg">Accessibility</h4>
+        <p class="text-sm text-gray-500 dark:text-gray-400">Designing inclusive interfaces following WCAG standards.</p>
+      </div>
+    </div>
+
+    <!-- Skill 6 -->
+    <div class="flex items-center bg-white dark:bg-gray-800 p-5 rounded-3xl shadow hover:shadow-lg transition transform hover:-translate-y-2" data-aos="fade-left">
+      <i class="fas fa-vials text-[#6b8e23] text-3xl mr-6"></i>
+      <div>
+        <h4 class="font-semibold text-lg">Usability Testing</h4>
+        <p class="text-sm text-gray-500 dark:text-gray-400">Testing & refining designs based on real user feedback.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!--Project-->
+<section  id="projects" class="py-16 bg-[#f7f9f4] dark:bg-gray-900">
+  <div class="max-w-5xl mx-auto px-6">
+    <h3 class="text-4xl font-bold mb-6 text-center text-[#6b8e23]" data-aos="fade-down">
+      ✨ My Projects
+    </h3>
+
+    <div class="grid gap-10 sm:grid-cols-1 md:grid-cols-2">
       <!-- Project Card 1 -->
-      <div class="bg-white dark:bg-gray-800 shadow-lg rounded-xl overflow-hidden hover:scale-105 transition flex flex-col" data-aos="zoom-in">
-        <img src="undraw_explore_kfv31.png" alt="Project 1" class="w-full h-48 object-cover">
-        <div class="p-5 flex flex-col flex-1">
-          <h4 class="text-xl font-semibold mb-2 text-[#6b8e23]">Explore Nepalgunj</h4>
-          <p class="text-gray-600 dark:text-gray-300 mb-4">A user-centered travel guide app designed to showcase Nepalgunj’s culture, attractions, and local experiences.</p>
-          <a href="https://www.figma.com/design/2EVzthJ7Hq9wByGCRFcdk9/portfolio?node-id=1-6&t=NVZclZvQfAqwvye7-1" target="_blank" class="text-[#6b8e23] hover:text-[#4b5d1f] mt-auto block">View on Figma</a>
+      <div class="group relative bg-white dark:bg-gray-800 rounded-2xl shadow-lg overflow-hidden transform transition hover:-translate-y-2 hover:shadow-2xl duration-300" data-aos="fade-up">
+        <img src="undraw_explore_kfv31.png" alt="Project 1" class="w-full h-64 object-cover group-hover:scale-105 transition duration-500">
+        <div class="p-6">
+          <h4 class="text-xl font-semibold mb-2 text-[#6b8e23]">Mobile App Design</h4>
+          <p class="text-gray-600 dark:text-gray-300 mb-4">A minimal mobile app prototype focusing on usability and micro-interactions. Clean UI and engaging micro-interactions for users.</p>
+          <a href="https://www.figma.com/design/2EVzthJ7Hq9wByGCRFcdk9/Explore-Nepalgunj?node-id=0-1&t=mJbsBXgH5tnn9hAS-1" target="_blank" class="text-[#6b8e23] font-medium hover:text-[#4b5d1f]">🔗 View on Figma</a>
         </div>
       </div>
+
       <!-- Project Card 2 -->
-      <div class="bg-white dark:bg-gray-800 shadow-lg rounded-xl overflow-hidden hover:scale-105 transition flex flex-col" data-aos="zoom-in" data-aos-delay="100">
-        <img src="undraw_online-learning_tgmv1.png" alt="Project 2" class="w-full h-48 object-cover">
-        <div class="p-5 flex flex-col flex-1">
+      <div class="group relative bg-white dark:bg-gray-800 rounded-2xl shadow-lg overflow-hidden transform transition hover:-translate-y-2 hover:shadow-2xl duration-300" data-aos="fade-up" data-aos-delay="100">
+        <img src="undraw_online-learning_tgmv1.png" alt="Project 2" class="w-full h-64 object-cover group-hover:scale-105 transition duration-500">
+        <div class="p-6">
           <h4 class="text-xl font-semibold mb-2 text-[#6b8e23]">Online Learning Platform</h4>
-          <p class="text-gray-600 dark:text-gray-300 mb-4">Designed a responsive e-learning platform to enhance user engagement through seamless course navigation and interactive content.</p>
-          <a href="https://www.figma.com/design/Tu0dqm6MKXuYO97JR7dXW3/-Shiristi-Singh-Final-project?node-id=0-1&t=6HxP2fkjfQSTlFzO-1" target="_blank" class="text-[#6b8e23] hover:text-[#4b5d1f] mt-auto block">View on Figma</a>
+          <p class="text-gray-600 dark:text-gray-300 mb-4">Responsive e-learning platform design that improves engagement with interactive content and intuitive navigation.</p>
+          <a href="https://www.figma.com/design/Tu0dqm6MKXuYO97JR7dXW3/-Shiristi-Singh-Final-project?node-id=0-1&t=6HxP2fkjfQSTlFzO-1" target="_blank" class="text-[#6b8e23] font-medium hover:text-[#4b5d1f]">🔗 View on Figma</a>
         </div>
       </div>
     </div>
-  </section>
+  </div>
+</section>
+
 
     <!-- Training Section -->
-  <section id="training" class="py-16 max-w-6xl mx-auto px-4">
-    <h3 class="text-3xl font-bold mb-10 text-center text-[#6b8e23]" data-aos="fade-down">Training & Certifications</h3>
-    <p class="text-lg text-center max-w-3xl mx-auto mb-8" data-aos="fade-up">
-        I’m committed to continuously improving my skills through relevant training and certifications. Below are some courses and programs I’ve completed to deepen my expertise in UI/UX design, user research, and interaction design.
-    </p>
-    <div class="max-w-3xl mx-auto">
-      <!-- Training Card 1 -->
-      <div class="bg-white dark:bg-gray-800 shadow-lg rounded-xl overflow-hidden hover:scale-105 transition p-5" data-aos="zoom-in">
-        <h4 class="text-xl font-semibold mb-2 text-[#6b8e23]">UI/UX Diploma Course</h4>
-        <p class="text-gray-600 dark:text-gray-300 mb-2">Skillsikshya(Vrit Technology) – [3 months]</p>
-        <p class="text-gray-700 dark:text-gray-300">The course covers user research, analysis techniques, design principles, and toola exploration, along with practical UX projects.</p>
-      <a href="certification.jpeg" target="_blank" 
-   class="bg-[#6b8e23] text-white px-4 py-2 rounded-full font-semibold shadow hover:bg-[#5c7a1f] inline-block mt-4">
-  View Certificate
-</a>
+<!-- Training & Academic Section -->
+<!-- Training & Academic Section -->
+<section id="training" class="py-20 bg-[#f9faf7] dark:bg-gray-900">
+  <div class="max-w-6xl mx-auto px-6">
+    <h3 class="text-4xl font-bold mb-12 text-center text-[#6b8e23]" data-aos="fade-down">
+      📚 Training & Academic Qualifications
+    </h3>
+
+    <!-- Training Section -->
+    <div class="mb-16 max-w-3xl mx-auto">
+      <h4 class="text-2xl font-semibold mb-6 text-center text-gray-800 dark:text-gray-200">Training & Certifications</h4>
+      <div class="bg-white dark:bg-gray-800 shadow-lg rounded-2xl p-6 hover:-translate-y-2 transition-all duration-300" data-aos="zoom-in">
+        <h5 class="text-xl font-semibold text-[#6b8e23] mb-2">UI/UX Diploma Course</h5>
+        <p class="text-gray-600 dark:text-gray-300 mb-2">Skillsikshya (Vrit Technology) – [3 months]</p>
+        <p class="text-gray-700 dark:text-gray-300 text-sm">
+          Covered user research, design principles, analysis techniques, and hands-on UX projects.
+        </p>
+        <a href="certification.jpeg" target="_blank"
+           class="bg-[#6b8e23] text-white px-4 py-2 rounded-full font-medium shadow hover:bg-[#556b2f] inline-block mt-4">
+           🎓 View Certificate
+        </a>
       </div>
     </div>
-  </section>
 
-  <!-- Contact Section -->
-  <section id="contact" class="py-16 px-4 max-w-3xl mx-auto">
-    <h3 class="text-3xl font-bold mb-10 text-center text-[#6b8e23]" data-aos="fade-down">Get in Touch</h3>
-    <div class="bg-white dark:bg-gray-800 p-8 shadow-lg rounded-xl space-y-4 text-center" data-aos="fade-up">
-      <p><i class="fas fa-envelope mr-2 text-[#6b8e23]"></i>Email: <a href="mailto:your@email.com" class="text-[#6b8e23] hover:text-[#4b5d1f]">shiristis8@gmail.com</a></p>
-      <p><i class="fab fa-linkedin mr-2 text-[#6b8e23]"></i>LinkedIn: <a href="https://www.linkedin.com/in/shiristi-singh/" class="text-[#6b8e23] hover:text-[#4b5d1f]" target="_blank">linkedin.com/in/Shiristi Singh</a></p>
-      <p><i class="fab fa-github mr-2 text-[#6b8e23]"></i>GitHub: <a href="https://github.com/shrissttyyy" class="text-[#6b8e23] hover:text-[#4b5d1f]" target="_blank">github.com/shrissttyyy</a></p>
-      <p><i class="fas fa-phone mr-2 text-[#6b8e23]"></i>Phone: <a href="tel:+1234567890" class="text-[#6b8e23] hover:text-[#4b5d1f]">+977 9848549500</a></p>
+    <!-- Academic Section -->
+    <div>
+      <h4 class="text-2xl font-semibold mb-6 text-center text-gray-800 dark:text-gray-200">Academic Qualifications</h4>
+      <div class="relative border-l-2 border-[#6b8e23] pl-10 space-y-10 max-w-3xl mx-auto">
+        
+        <!-- Qualification 1 -->
+        <div class="relative" data-aos="fade-right">
+          <!-- Dot -->
+          <span class="absolute -left-5 top-2 w-4 h-4 bg-[#6b8e23] rounded-full border-2 border-white dark:border-gray-900"></span>
+          <h5 class="text-lg font-semibold text-[#6b8e23]">Bachelor in Computer Application</h5>
+          <p class="text-gray-600 dark:text-gray-300 text-sm">Nepalgunj Campus affiliated by Tribhuwan University • Running 7th Semester • Started 2021</p>
+          <p class="text-gray-700 dark:text-gray-300 text-sm">Specialized Human-Computer Interaction, and Frontend Development.</p>
+        </div>
 
+        <!-- Qualification 2 -->
+        <div class="relative" data-aos="fade-right" data-aos-delay="100">
+          <!-- Dot -->
+          <span class="absolute -left-5 top-2 w-4 h-4 bg-[#6b8e23] rounded-full border-2 border-white dark:border-gray-900"></span>
+          <h5 class="text-lg font-semibold text-[#6b8e23]">High School (Business Math)</h5>
+          <p class="text-gray-600 dark:text-gray-300 text-sm">Brightland College • 2018 – 2020</p>
+          <p class="text-gray-700 dark:text-gray-300 text-sm">Focused on Mathematics and Business Studies foundation.</p>
+        </div>
+
+      </div>
     </div>
-  </section>
+  </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="py-20 bg-[#f9faf7] dark:bg-gray-900">
+  <div class="max-w-4xl mx-auto px-6 text-center">
+    <h3 class="text-4xl font-bold mb-6 text-[#6b8e23]" data-aos="fade-down">
+      📩 Get in Touch
+    </h3>
+    <p class="text-lg text-gray-600 dark:text-gray-300 mb-12 max-w-2xl mx-auto" data-aos="fade-up">
+      I’d love to connect! Whether you have a project, an opportunity, or just want to say hi — feel free to reach out.
+    </p>
+
+    <!-- Contact Info Grid -->
+    <div class="grid md:grid-cols-2 gap-8">
+      <!-- Email -->
+      <div class="group bg-white dark:bg-gray-800 p-6 rounded-2xl shadow-lg hover:-translate-y-2 hover:shadow-xl transition duration-300" data-aos="zoom-in">
+        <i class="fas fa-envelope text-3xl text-[#6b8e23] mb-3"></i>
+        <p class="font-medium text-gray-800 dark:text-gray-200">Email</p>
+        <a href="mailto:shiristis8@gmail.com" class="text-[#6b8e23] hover:text-[#4b5d1f]">
+          shiristis8@gmail.com
+        </a>
+      </div>
+
+      <!-- LinkedIn -->
+      <div class="group bg-white dark:bg-gray-800 p-6 rounded-2xl shadow-lg hover:-translate-y-2 hover:shadow-xl transition duration-300" data-aos="zoom-in" data-aos-delay="100">
+        <i class="fab fa-linkedin text-3xl text-[#6b8e23] mb-3"></i>
+        <p class="font-medium text-gray-800 dark:text-gray-200">LinkedIn</p>
+        <a href="https://www.linkedin.com/in/shiristi-singh/" target="_blank" class="text-[#6b8e23] hover:text-[#4b5d1f]">
+          linkedin.com/in/shiristi-singh
+        </a>
+      </div>
+
+      <!-- GitHub -->
+      <div class="group bg-white dark:bg-gray-800 p-6 rounded-2xl shadow-lg hover:-translate-y-2 hover:shadow-xl transition duration-300" data-aos="zoom-in" data-aos-delay="200">
+        <i class="fab fa-github text-3xl text-[#6b8e23] mb-3"></i>
+        <p class="font-medium text-gray-800 dark:text-gray-200">GitHub</p>
+        <a href="https://github.com/shrissttyyy" target="_blank" class="text-[#6b8e23] hover:text-[#4b5d1f]">
+          github.com/shrissttyyy
+        </a>
+      </div>
+
+      <!-- Phone -->
+      <div class="group bg-white dark:bg-gray-800 p-6 rounded-2xl shadow-lg hover:-translate-y-2 hover:shadow-xl transition duration-300" data-aos="zoom-in" data-aos-delay="300">
+        <i class="fas fa-phone text-3xl text-[#6b8e23] mb-3"></i>
+        <p class="font-medium text-gray-800 dark:text-gray-200">Phone</p>
+        <a href="tel:+9779848549500" class="text-[#6b8e23] hover:text-[#4b5d1f]">
+          +977 9848549500
+        </a>
+      </div>
+    </div>
+
+    <!-- CTA Button -->
+    <div class="mt-12" data-aos="fade-up">
+      <a href="mailto:shiristis8@gmail.com" 
+         class="bg-[#6b8e23] text-white px-6 py-3 rounded-full font-semibold shadow-lg hover:bg-[#556b2f] transition duration-300">
+         💬 Let’s Connect
+      </a>
+    </div>
+  </div>
+</section>
+
 
   <!-- Footer -->
   <footer class="bg-[#4b5d1f] text-white py-6 text-center">
